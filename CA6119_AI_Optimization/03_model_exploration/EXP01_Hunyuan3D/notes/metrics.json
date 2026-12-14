@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-14T09:10:49.539021+00:00",
+  "source_download": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP01_Hunyuan3D\\raw_export\\white_mesh.obj",
+  "source_note": "Downloaded file begins with %TSD-Header% (nonstandard). Blender imported it; clean OBJ re-exported from blend.",
+  "canonical_clean_obj": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP01_Hunyuan3D\\raw_export\\EXP01_hunyuan3d21_shape_clean.obj",
+  "platform": "Tencent Hunyuan3D-2.1 HF Space",
+  "mode": "Gen Shape (no texture)",
+  "bbox_mm_after_height_norm": [
+    243.65991353988647,
+    243.41745674610138,
+    200.0000047513275
+  ],
+  "target_height_mm": 200.0,
+  "mesh_object_count": 1,
+  "object_names": [
+    "EXP01_hunyuan3d21_shape"
+  ],
+  "vertex_count": 276524,
+  "edge_count": 829578,
+  "face_count": 553052,
+  "triangle_count": 553052,
+  "findings": "Shape-only untextured mesh; outer silhouette shell only; interior ornaments not recovered; tris=553052; size_mm=243.66x243.42x200.00; width_vs_trad=2.8%; width_vs_meshy=-2.1%",
+  "qualitative_round1": {
+    "true_3d_interior": "Fail",
+    "usable_as_final_candidate": false,
+    "keep_as_comparison_case": true
+  }
+}

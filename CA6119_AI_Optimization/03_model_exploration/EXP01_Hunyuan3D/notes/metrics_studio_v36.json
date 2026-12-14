@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-14T09:50:49.459851+00:00",
+  "glb": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP01_Hunyuan3D\\raw_export\\EXP01_hunyuan_studio_v36.glb",
+  "obj_zip": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP01_Hunyuan3D\\raw_export\\EXP01_hunyuan_studio_v36_obj.zip",
+  "platform": "Tencent Hunyuan3D Official Studio (3d.hunyuan.tencent.com)",
+  "model_version": "V3.6 high-poly image-to-3D",
+  "settings": {
+    "mode": "\u56fe\u751f3D / \u5355\u56fe",
+    "face_option_selected_in_ui": "2M",
+    "texture": "on (delighting on; 2K png requested)",
+    "ui_reported_faces_vertices": "488080 faces / 321220 verts (studio overlay)"
+  },
+  "raw_bbox_mm": [
+    960.702657699585,
+    961.5685939788818,
+    760.0120306015015
+  ],
+  "scale_to_200mm_height": 0.2631537290820418,
+  "bbox_mm_after_norm": [
+    252.81250476837158,
+    253.0403733253479,
+    200.00000298023224
+  ],
+  "mesh_object_count": 1,
+  "object_names": [
+    "Mesh_0"
+  ],
+  "vertex_count": 321220,
+  "edge_count": 802609,
+  "face_count": 488080,
+  "triangle_count": 488080,
+  "findings": "Official studio V3.6 textured high-poly; interior ornaments visible in preview; objs=1; tris=488080; size_mm=252.81x253.04x200.00; width_vs_trad=6.7%; width_vs_meshy=1.6%"
+}
