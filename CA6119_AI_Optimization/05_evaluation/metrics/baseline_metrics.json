@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-12-14T07:15:18.438454+00:00",
+  "blender_version": "4.5.17 LTS",
+  "import_settings": {
+    "unit_system": "METRIC",
+    "unit_scale": 1.0,
+    "traditional_import_scale": 0.001,
+    "ai_import_scale": 1.0,
+    "forward": "-Z",
+    "up": "Y",
+    "ai_offset_x_mm": 300.0
+  },
+  "source_files": {
+    "traditional_obj": "D:\\CA6119\\CA6119_AI_Optimization\\01_reference\\traditional_model\\SnowGlobe_Complete.obj",
+    "ai_obj": "D:\\CA6119\\CA6119_AI_Optimization\\02_baseline\\Meshy_6_Lite\\SnowGlobe_AI_v0.1.0\\SnowGlobe_AI.obj",
+    "ai_version_note": "Meshy 6 Lite v01 (post material/glass/scale adjustments by classmate A); raw generation unavailable"
+  },
+  "traditional": {
+    "bbox_mm": [
+      237.0438575744629,
+      237.0438575744629,
+      200.00004768371582
+    ],
+    "report_ref_mm": [
+      237.04,
+      237.04,
+      200.0
+    ],
+    "stats": {
+      "mesh_object_count": 9,
+      "object_names": [
+        "Bunny",
+        "Gift_Front",
+        "Gift_Left",
+        "Gift_Right",
+        "Glass_Cover",
+        "Snow_Insert",
+        "Tree_Left",
+        "Tree_Right",
+        "Wood_Base"
+      ],
+      "vertex_count": 1905314,
+      "edge_count": 5276655,
+      "face_count": 3370985,
+      "triangle_count": 3811340
+    }
+  },
+  "ai_meshy6lite_v01": {
+    "bbox_mm": [
+      248.8749921321869,
+      248.9350140094757,
+      200.00003278255463
+    ],
+    "report_ref_mm": [
+      248.88,
+      248.93,
+      200.0
+    ],
+    "stats": {
+      "mesh_object_count": 1,
+      "object_names": [
+        "Meshy6Lite_original_geometry_material_refinement"
+      ],
+      "vertex_count": 190279,
+      "edge_count": 571359,
+      "face_count": 380906,
+      "triangle_count": 380906
+    }
+  }
+}

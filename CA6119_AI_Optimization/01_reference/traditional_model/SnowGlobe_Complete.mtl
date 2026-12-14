@@ -1,0 +1,321 @@
+# Material library for SnowGlobe_Complete.obj, exported from Blender 5.3.0
+# www.blender.org
+
+newmtl Glass_Shell
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+Pr 0.035000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+Tf 1.000000 1.000000 1.000000
+
+newmtl Surface_01
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_02
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_03
+Ks 0.300000 0.300000 0.300000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.280000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_04
+Ks 0.300000 0.300000 0.300000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.280000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_05
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.550000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_06
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_07
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.380000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_08
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_09
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 3
+Pm 0.880000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_10
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_11
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_12
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_13
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.460000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.250000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_14
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_15
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_16
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Surface_17
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd textures/BaseColor.png
+map_Pr textures/Roughness.exr
+map_Bump -bm 1.000000 textures/Normal.exr
+
+newmtl Wood_Seat_Cut
+Kd 0.035000 0.012000 0.006000
+Ks 0.300000 0.300000 0.300000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.750000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl Snow_Perimeter_Cut
+Kd 0.800000 0.810000 0.810000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.850000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+

@@ -1,0 +1,15 @@
+# Large source archives — keep local only
+SnowGlobe_AI_v0.1.0.zip
+SnowGlobe_OBJ_v1.1.1.zip
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Blender backups
+*.blend1
+*.blend2

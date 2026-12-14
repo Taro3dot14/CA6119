@@ -1,0 +1,46 @@
+# Model assets are distributed in separate, versioned release attachments.
+*.obj
+*.mtl
+*.stl
+*.fbx
+*.glb
+*.gltf
+*.ply
+*.usdz
+*.3mf
+*.blend*
+*.zip
+*.7z
+*.rar
+/traditional_modeling/textures/
+/release_packages/
+
+# Local source documents and working records are not public deliverables.
+*.docx
+*.pdf
+*.json
+*.txt
+*.log
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.exr
+*.hdr
+*.tif
+*.tiff
+
+# Only the four figures referenced by the traditional report are public.
+!/traditional_modeling/references/01_Native_Blender_Render.png
+!/traditional_modeling/references/02_Orthographic_Views.png
+!/traditional_modeling/references/03_Exploded_Assembly.png
+!/traditional_modeling/references/04_Sections_and_Interfaces.png
+
+# AI working files stay local; publish only these selected documents/figures.
+/ai_reconstruction/*
+!/ai_reconstruction/README.md
+!/ai_reconstruction/AI_Reconstruction_Report.en.md
+!/ai_reconstruction/references/
+/ai_reconstruction/references/*
+!/ai_reconstruction/references/input.png
+!/ai_reconstruction/references/comparison.png

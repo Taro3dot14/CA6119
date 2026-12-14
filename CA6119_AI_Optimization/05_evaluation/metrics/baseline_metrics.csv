@@ -1,0 +1,3 @@
+model,mesh_objects,vertices,faces,triangles,width_mm,depth_mm,height_mm,ref_width_mm,ref_depth_mm,ref_height_mm,width_dev_pct,depth_dev_pct,height_dev_pct
+traditional,9,1905314,3370985,3811340,237.044,237.044,200.0,237.04,237.04,200.0,0.002,0.002,0.0
+ai_meshy6lite_v01,1,190279,380906,380906,248.875,248.935,200.0,248.88,248.93,200.0,0.002,0.002,0.0
