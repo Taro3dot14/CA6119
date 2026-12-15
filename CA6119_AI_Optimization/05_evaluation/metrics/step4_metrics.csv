@@ -2,6 +2,6 @@ model_id,label,mesh_objects,vertices,faces,triangles,width_mm,depth_mm,height_mm
 traditional,Traditional Blender (9-part),9,1905314,3370985,3811340,237.0438,237.0438,200.0,0.0016,0.0016,0.0,9,True,Reference CAD; nine named components.
 meshy6lite_v01,Meshy 6 Lite v01,1,190279,380906,380906,248.875,248.935,200.0,4.9928,5.0181,-0.0,1,True,A classmate baseline; post-processed materials/scale. Single fused mesh.
 hunyuan_studio_v36,Hunyuan3D Studio V3.6,1,321220,488080,488080,252.8125,253.0404,200.0,6.6539,6.7501,0.0,1,True,Official studio textured high-poly; single mesh object.
-gpt_blender_exp06g,GPT + Blender EXP06G (primary),69,219072,404392,404392,237.964,237.964,200.0,0.3898,0.3898,-0.0,69,True,Friend-account short-prompt primary GPT control; first script sealed.
+gpt_blender_exp06g,GPT + Blender EXP06G (primary),69,219072,404392,404392,237.964,237.964,200.0,0.3898,0.3898,-0.0,69,True,Own short-prompt primary GPT control; first script sealed.
 gpt_blender_exp06f,GPT + Blender EXP06F (protocol appendix),428,759106,762116,1516508,241.3421,241.3419,200.0,1.8149,1.8149,-0.0,428,True,Isolated long-task appendix; not the primary GPT comparison slot.
 hunyuan_hf_shape,Hunyuan3D-2.1 HF Gen Shape,1,276524,553052,553052,243.66,243.418,200.0,2.7928,2.6907,-0.0,1,True,Shape-only shell; interior ornaments not recovered. Comparison case.

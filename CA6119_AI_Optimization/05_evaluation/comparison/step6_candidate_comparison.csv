@@ -3,5 +3,5 @@ rank_criterion_order,criterion,meshy6lite_v01,hunyuan_studio_v36,gpt_blender_exp
 2,Geometric accuracy vs traditional @200mm height,Width +4.99% / Depth +5.02%,Width +6.65% / Depth +6.75%,Width +0.39% / Depth +0.39%,GPT-G
 3,Local detail fidelity,Partial bows/decor; textured lettering; strong photo-like bake,Partial decor; readable lettering; weaker dome,Pass trees/bunny/lettering geometry; bows Partial (authored),Meshy for baked photo look; GPT-G for editable geometric detail
 4,Editability and post-processing difficulty,1 fused → 4 loose parts after Step5; hard to get 9 CAD parts,1 fused mesh; high repair cost,69 meshes grouped into Glass/Base/Snow/Trees/Bunny/Gifts,GPT-G
-5,Generation time and cost,Free Lite export (A); already available,Free daily studio quota; ~400s class UI,Friend-account unmetered; Blender ~2s local,Tie (all zero export fee on chosen paths)
+5,Generation time and cost,Free Lite export (A); already available,Free daily studio quota; ~400s class UI,Own GPT session; unmetered; Blender ~2s local,Tie (all zero export fee on chosen paths)
 final_decision,,,,"Selected: GPT + Blender EXP06G (OPT04 post). Meshy remains best pure image-to-3D baseline. Hunyuan not selected."

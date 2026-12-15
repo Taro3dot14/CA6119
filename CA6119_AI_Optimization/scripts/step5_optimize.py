@@ -23,7 +23,7 @@ GPTG_BLEND = (
     ROOT
     / "03_model_exploration"
     / "EXP06_GPT_Blender"
-    / "EXP06G_friend_account"
+    / "EXP06G_short_prompt"
     / "comparison"
     / "scaled.blend"
 )

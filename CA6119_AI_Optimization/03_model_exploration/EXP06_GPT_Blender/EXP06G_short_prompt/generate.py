@@ -1,8 +1,9 @@
-"""Run the classmate's first script once in factory Blender and seal exports.
+"""Run the author's first GPT script once in factory Blender and seal exports.
 
-EXP06G is a friend-account trial. The submitted script may create temporary
-texture PNGs and load them; Python file audit therefore allows the system temp
-directory and the Blender install tree, and blocks other project paths.
+EXP06G is the author's own short-prompt GPT → Blender trial. The submitted
+script may create temporary texture PNGs and load them; Python file audit
+therefore allows the system temp directory and the Blender install tree, and
+blocks other project paths.
 """
 from datetime import datetime, timezone
 from hashlib import sha256

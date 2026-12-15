@@ -27,7 +27,7 @@ Appendix: EXP06F (long-task AppContainer), Hi3D / HF Shape (qualitative).
 | Step | Outcome |
 | --- | --- |
 | 1–2 | Local environment; traditional + Meshy baselines staged under `01_reference/`, `02_baseline/` |
-| 3 | Additional tools: Hunyuan Studio V3.6; GPT Blender D/E/F/G (G = friend short prompt) |
+| 3 | Additional tools: Hunyuan Studio V3.6; GPT Blender D/E/F/G (G = own short prompt) |
 | 4 | Unified 200 mm eval → `05_evaluation/metrics/step4_*.csv` |
 | 5 | OPT01–04; GPT-G post-process as OPT04 |
 | 6 | Final pick: **GPT-G + OPT04** |
@@ -46,7 +46,7 @@ Appendix: EXP06F (long-task AppContainer), Hi3D / HF Shape (qualitative).
 | GPT EXP06F | Long task / AppContainer | Local | Protocol appendix |
 | Hi3D / HF Shape | Previews | Limited | Negative / qualitative controls |
 
-**EXP06G protocol (summary):** friend account received only a short English prompt plus `input.png`; returned `WinterGlobe.py` (stored as `model.py`). Geometry is authored in script; runtime build does not re-read the PNG. Sealed raw + 200 mm scaled assets live under `03_model_exploration/EXP06_GPT_Blender/EXP06G_friend_account/`.
+**EXP06G protocol (summary):** author used a short English prompt plus `input.png` in their own GPT session; returned `WinterGlobe.py` (stored as `model.py`). Geometry is authored in script; runtime build does not re-read the PNG. Sealed raw + 200 mm scaled assets live under `03_model_exploration/EXP06_GPT_Blender/EXP06G_short_prompt/`.
 
 ---
 
@@ -148,4 +148,4 @@ See `07_report/HANDOFF_classmate_C.md` for units, known defects, and files to va
 | Step 7 comparison | `05_evaluation/comparison/step7_traditional_vs_ai.md` |
 | Final model | `06_final_model/` |
 | Automation | `scripts/step4_*.py` … `step8_*.py` |
-| EXP06G sealed run | `03_model_exploration/EXP06_GPT_Blender/EXP06G_friend_account/` |
+| EXP06G sealed run | `03_model_exploration/EXP06_GPT_Blender/EXP06G_short_prompt/` |

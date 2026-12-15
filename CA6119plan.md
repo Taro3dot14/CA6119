@@ -165,7 +165,7 @@ CA6119_AI_Optimization/
 Step 3 **暂时不再扩展** TRELLIS.2、Rodin、Seed3D 等付费/受阻平台。当前可进入正式对比的新增路线为：
 
 1. **Tencent Hunyuan3D**（已导出：HF Shape + Official Studio V3.6）
-2. **GPT + Blender Python**（**主对照：EXP06G** 朋友账号 + 短 prompt；**附录：EXP06F** 隔离执行 + 长 `task.txt`）
+2. **GPT + Blender Python**（**主对照：EXP06G** 本人短 prompt；**附录：EXP06F** 隔离执行 + 长 `task.txt`）
 
 **Hi3D / Hitem3D** 仅有网页预览截图、免费档无法下载 mesh，**不进入定量 mesh 对比**，可保留截图作定性补充说明。
 
@@ -175,9 +175,9 @@ Step 3 **暂时不再扩展** TRELLIS.2、Rodin、Seed3D 等付费/受阻平台�
 |---|---|---|
 | A 同学基线 | **Meshy 6 Lite v01** | `02_baseline/Meshy_6_Lite/` |
 | Step 3 新增 | **Hunyuan3D** | `03_model_exploration/EXP01_Hunyuan3D/` |
-| Step 3 新增 | **GPT + Blender（主对照 G）** | `EXP06_GPT_Blender/EXP06G_friend_account/`；F 见 `EXP06F_isolated/` 协议附录 |
+| Step 3 新增 | **GPT + Blender（主对照 G）** | `EXP06_GPT_Blender/EXP06G_short_prompt/`；F 见 `EXP06F_isolated/` 协议附录 |
 
-三者均使用同一张 `input.png`（或等价副本）作为产品图像输入；GPT 路线另有任务文本约束，报告中需与图生 3D 平台区分说明。主对照采用 G 的原因：外账号、一句短 prompt，与 Meshy/Hunyuan 的“单图输入”更可比；F 证明加严隔离与长任务仍可出结果，但不作为主槽位。
+三者均使用同一张 `input.png`（或等价副本）作为产品图像输入；GPT 路线另有任务文本约束，报告中需与图生 3D 平台区分说明。主对照采用 G 的原因：本人账号、一句短 prompt，与 Meshy/Hunyuan 的“单图输入”更可比；F 证明加严隔离与长任务仍可出结果，但不作为主槽位。
 
 #### 3.2 调研与实验记录要求
 

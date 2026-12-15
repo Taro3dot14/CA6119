@@ -1,6 +1,6 @@
-# EXP06G · Friend-account GPT re-run (short prompt)
+# EXP06G · Own GPT short-prompt run
 
-15 December 2026 · classmate GPT account · Blender 4.5.17 LTS
+15 December 2026 · author’s GPT session · Blender 4.5.17 LTS
 
 [Received script](../WinterGlobe.py) · [Protocol copy](../model.py) · [Task](../protocol/task.txt) · [Sealed BLEND](../raw_export/original.blend) · [200 mm OBJ](../comparison/scaled.obj)
 
@@ -28,4 +28,4 @@ Screenshots: `../screenshots/` (front, oblique, back, right, top, solid, interio
 
 ## Relation to F
 
-EXP06G is the **primary GPT + Blender control** for Step 3/4 (short prompt, friend account). EXP06F remains a **protocol appendix** (long task + AppContainer). Do not overwrite F archives.
+EXP06G is the **primary GPT + Blender control** for Step 3/4 (own short prompt). EXP06F remains a **protocol appendix** (long task + AppContainer). Do not overwrite F archives.

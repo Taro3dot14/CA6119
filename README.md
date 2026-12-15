@@ -61,7 +61,7 @@ All steps below are **done** as of 2026-12-15.
 | Step | Name | Outcome |
 | --- | --- | --- |
 | 1–2 | Environment + baselines | Blender 4.5.17 LTS CLI verified; traditional + Meshy 6 Lite staged |
-| 3 | AI tool exploration | Hunyuan Studio V3.6; GPT+Blender EXP06D–G (G = friend short-prompt primary) |
+| 3 | AI tool exploration | Hunyuan Studio V3.6; GPT+Blender EXP06D–G (G = short-prompt primary) |
 | 4 | Unified evaluation | All candidates normalized to **200 mm height**; CSV/JSON + screenshots |
 | 5 | Optimization | OPT01–04; **OPT04** = GPT-G collections / glass / orientation polish |
 | 6 | Final selection | **GPT-G + OPT04** chosen among Meshy / Hunyuan / GPT-G |
@@ -101,10 +101,10 @@ All steps below are **done** as of 2026-12-15.
 
 ### 6.3 EXP06G protocol (why it is hybrid)
 
-- Friend account received a **short English prompt** + the shared `input.png`.
+- Author sent a **short English prompt** + the shared `input.png` to GPT (own session).
 - Returned a Blender Python script (`WinterGlobe.py` → stored as `model.py`).
 - Geometry is **authored in the script**; runtime build does **not** re-read the PNG.
-- Sealed run: [`CA6119_AI_Optimization/03_model_exploration/EXP06_GPT_Blender/EXP06G_friend_account/`](CA6119_AI_Optimization/03_model_exploration/EXP06_GPT_Blender/EXP06G_friend_account/)
+- Sealed run: [`CA6119_AI_Optimization/03_model_exploration/EXP06_GPT_Blender/EXP06G_short_prompt/`](CA6119_AI_Optimization/03_model_exploration/EXP06_GPT_Blender/EXP06G_short_prompt/)
 
 ---
 

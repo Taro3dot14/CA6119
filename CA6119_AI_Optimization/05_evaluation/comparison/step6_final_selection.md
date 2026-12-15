@@ -16,12 +16,12 @@ Designated files:
 | --- | --- |
 | BLEND | `06_final_model/SnowGlobe_AI_Final.blend` |
 | OBJ | `06_final_model/SnowGlobe_AI_Final.obj` |
-| Source experiment | `03_model_exploration/EXP06_GPT_Blender/EXP06G_friend_account/` (sealed) |
+| Source experiment | `03_model_exploration/EXP06_GPT_Blender/EXP06G_short_prompt/` (sealed) |
 | Post-process | `04_optimization/OPT04_gptg_postprocess/` |
 
 ### Mandatory labeling
 
-This selection is **GPT + Blender Python (procedural / hybrid)**, driven by a short single-image prompt on a friend account. It is **not** a pure neural image-to-3D mesh like Meshy/Hunyuan. Runtime geometry did not re-read `input.png`; visual estimates were encoded in the submitted script.
+This selection is **GPT + Blender Python (procedural / hybrid)**, driven by a short single-image prompt in the author's own GPT session. It is **not** a pure neural image-to-3D mesh like Meshy/Hunyuan. Runtime geometry did not re-read `input.png`; visual estimates were encoded in the submitted script.
 
 ## Comparison snapshot @ 200 mm
 

@@ -6,7 +6,7 @@ Unified assessment for the three primary AI candidates plus reference / appendix
 
 1. **Meshy 6 Lite v01** — A’s baseline  
 2. **Hunyuan3D Studio V3.6** — Step 3 export  
-3. **GPT + Blender EXP06G** — friend-account short-prompt primary GPT control  
+3. **GPT + Blender EXP06G** — own short-prompt primary GPT control  
 
 **Appendix:** EXP06F (long task + AppContainer isolation), Hunyuan HF Gen Shape, Hi3D previews.  
 Traditional Blender model is the geometric reference.

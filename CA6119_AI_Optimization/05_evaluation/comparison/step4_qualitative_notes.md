@@ -39,7 +39,7 @@ Other appendix: Hunyuan HF Gen Shape; Hi3D preview screenshots only.
 ### GPT + Blender EXP06G (primary)
 - **Pass:** separable glass/base/snow/trees/bunny/gifts; interior clay confirms volumetric ornaments; lettering geometric; glass hide works (`Blown glass | double wall`).
 - **Partial:** bows/branch tips are authored estimates; absolute scale imposed after generation (200 mm).
-- **Notes:** Short prompt; friend account; runtime did not re-open `input.png` (procedural textures).
+- **Notes:** Short prompt; own GPT session; runtime did not re-open `input.png` (procedural textures).
 
 ### GPT + Blender EXP06F (protocol appendix)
 Same structural family as G (editable procedural snow globe). Differences are protocol (long task, AppContainer) and denser mesh (428 objects / 1.52M tris; width +1.8% vs trad). Not used as the main GPT slot in strip comparisons.
@@ -53,5 +53,5 @@ Unchanged: HF = outer shell only; Hi3D = preview Unknown for mesh criteria.
 | --- | --- | --- |
 | Meshy 6 Lite v01 | From A’s report; free Lite export | 0 |
 | Hunyuan Studio V3.6 | ~400+ s class (UI); free daily quota | 0 |
-| GPT EXP06G | Friend-account authoring unmetered; Blender ~2.0 s | 0 local |
+| GPT EXP06G | Own GPT authoring unmetered; Blender ~2.0 s | 0 local |
 | GPT EXP06F | Authoring ~540 s CLI; Blender ~1.3 s | 0 local |

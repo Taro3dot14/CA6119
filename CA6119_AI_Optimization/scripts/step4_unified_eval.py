@@ -37,7 +37,7 @@ GPT_G_OBJ = (
     ROOT
     / "03_model_exploration"
     / "EXP06_GPT_Blender"
-    / "EXP06G_friend_account"
+    / "EXP06G_short_prompt"
     / "comparison"
     / "scaled.obj"
 )
@@ -454,7 +454,7 @@ def main() -> None:
             "gpt_blender_exp06g",
             "GPT + Blender EXP06G (primary)",
             gptg,
-            "Friend-account short-prompt primary GPT control; first script sealed.",
+            "Own short-prompt primary GPT control; first script sealed.",
         )
     )
 

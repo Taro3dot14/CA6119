@@ -46,7 +46,7 @@ Strip views: `screenshots/step7/compare_strip_front.png`, `compare_strip_oblique
 | Stage | Traditional | Meshy original AI | Final GPT-G |
 | --- | --- | --- | --- |
 | Input preparation | Reference design / modeling brief | Retouch → `input.png` (A) | Same shared `input.png` |
-| AI / authoring generation | N/A (manual CAD) | Meshy generate (A; not re-timed) | Friend GPT first script (unmetered) |
+| AI / authoring generation | N/A (manual CAD) | Meshy generate (A; not re-timed) | Own GPT first script (unmetered) |
 | Human operation | Full modeling session | Upload, review, pick Lite | Dispatch prompt; receive `.py` |
 | Post-processing | Materials/assembly in CAD | Material/glass/scale → v01 | OPT04 grouping + glass tune |
 | Export | OBJ package | OBJ/GLB package | BLEND + OBJ |

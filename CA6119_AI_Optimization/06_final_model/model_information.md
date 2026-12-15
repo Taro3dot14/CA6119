@@ -3,14 +3,14 @@
 ## Selection
 
 - **Decision date:** 2026-12-15  
-- **Selected pipeline:** GPT + Blender Python · **EXP06G** (friend-account short prompt) + Step 5 OPT04 post-process  
+- **Selected pipeline:** GPT + Blender Python · **EXP06G** (own short prompt) + Step 5 OPT04 post-process  
 - **Not pure image-to-3D:** procedural script authored from a single attached PNG; see Step 6 note.
 
 ## Provenance
 
 | Stage | Location |
 | --- | --- |
-| Input image | `03_model_exploration/EXP06_GPT_Blender/EXP06G_friend_account/input/input.png` |
+| Input image | `03_model_exploration/EXP06_GPT_Blender/EXP06G_short_prompt/input/input.png` |
 | Prompt | `Generate a 3D model from the attached image using Blender Python.` |
 | First script | `.../WinterGlobe.py` (= `model.py`) |
 | Sealed raw | `.../raw_export/original.*` |

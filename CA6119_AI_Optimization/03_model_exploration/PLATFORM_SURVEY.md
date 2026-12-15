@@ -15,7 +15,7 @@ Shared input (do not replace unless running a controlled ablation):
 | 2 | **Microsoft TRELLIS.2** | Official HF Space; free GLB export; PBR / transparency claims useful for glass |
 | 3 | **Hyper3D Rodin** | Free preview for some tiers; OBJ/GLB export; pay-by-confirm (ask before spending) |
 | 4 | **Hi3D (ex-Hitem3D)** | Useful for visual preview only on free plan — **downloads locked** without paid plan |
-| 5 | GPT + Blender Python | **Primary:** [EXP06G](EXP06_GPT_Blender/EXP06G_friend_account/notes/run.md) (friend account, short prompt). **Appendix:** [EXP06F](EXP06_GPT_Blender/EXP06F_isolated/notes/run.md) (isolated long task). Earlier: E blind, D image-only, C hybrid. |
+| 5 | GPT + Blender Python | **Primary:** [EXP06G](EXP06_GPT_Blender/EXP06G_short_prompt/notes/run.md) (own GPT session, short prompt). **Appendix:** [EXP06F](EXP06_GPT_Blender/EXP06F_isolated/notes/run.md) (isolated long task). Earlier: E blind, D image-only, C hybrid. |
 
 A classmate already screened Meshy / Tripo. Do **not** repeat those as new exploration unless needed for unified scoring later.
 

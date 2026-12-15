@@ -69,7 +69,7 @@ Folder: `04_optimization/OPT04_gptg_postprocess/`
 | Exports | `EXP06G_post.blend`, `.obj` (source sealed G untouched) |
 | Before/after / interior | `before/`, `after/` |
 
-This is **organization + material polish**, not a new generation. Origin remains friend-account short-prompt procedural script.
+This is **organization + material polish**, not a new generation. Origin remains own short-prompt procedural script.
 
 ## Re-check vs Step 4 criteria
 
