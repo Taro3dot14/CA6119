@@ -1,0 +1,30 @@
+{
+  "experiment": "EXP06F",
+  "model": "gpt-6.3-astra",
+  "input": "input.png",
+  "input_sha256": "988cb5937a4af1640bb9c0a6a47d272e96b7a8bad624c3a3549a9a5910edd4a0",
+  "prompt_sha256": "fccbf5bc389e08661535af666f19dd2ffc25adf8b960758b50d35298afcf83ed",
+  "session": "ephemeral, read-only, no resume",
+  "turn_count": 1,
+  "tool_calls_in_event_log": 0,
+  "author_seconds": 540.348,
+  "script_sha256": "aa729fabfeeb696c8ddb53d57edb8c29587623b9077100451ea092fdd248d30c",
+  "script_edits": 0,
+  "blender": "4.5.17 LTS",
+  "global_seed": 241225,
+  "tree_seeds": [
+    319,
+    762
+  ],
+  "appcontainer": 1,
+  "network_capabilities": [],
+  "outside_read": "permission denied",
+  "execution_seconds": 1.3089,
+  "export_seconds": 0.2142,
+  "sealed_utc": "2026-12-15T00:40:05.408382+00:00",
+  "raw_sha256": {
+    "original.blend": "64b2796cd726c26fd9b3b5190ad6706ee9252775884153e0c7c3c050279a39e1",
+    "original.mtl": "fd93788c692120f88a6d369d3a0a1a9c0bcac8dbe5e19f428ce34d2e187fc899",
+    "original.obj": "220b1d7e21c624c2c56397c0316fc916070bff4901c7ce8a13d672af540f67a0"
+  }
+}

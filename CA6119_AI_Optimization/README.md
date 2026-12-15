@@ -87,6 +87,21 @@ Please obtain these if available (do not invent substitutes):
 
 Until those arrive, baseline work uses the released OBJ packages only, and reports must state that the “original unrefined AI mesh” may be unavailable.
 
+## Progress (2026-12-15)
+
+| Step | Status | Key outputs |
+| --- | --- | --- |
+| 1–2 | Done | Traditional + Meshy baselines staged |
+| 3 | Done | Hunyuan Studio V3.6; GPT EXP06G (primary) / F (appendix) |
+| 4 | Done | `05_evaluation/metrics/step4_*` |
+| 5 | Done | `04_optimization/OPT01–04` (Final uses OPT04) |
+| 6 | Done | Final = GPT-G OPT04 · `05_evaluation/comparison/step6_final_selection.md` |
+| 7 | Done | Trad vs Meshy vs Final · `05_evaluation/comparison/step7_traditional_vs_ai.md` |
+| 8 | Done | `06_final_model/SnowGlobe_AI_Final.*` · report `07_report/AI_Optimization_Report.en.md` · C handoff `07_report/HANDOFF_classmate_C.md` |
+
+**Final AI label:** GPT + Blender Python (procedural / hybrid), not pure image-to-3D.  
+**OBJ reimport check:** 237.96 × 237.96 × 200 mm · 404,392 tris · 69 meshes.
+
 ## Notes
 
 - Do not modify or overwrite files under `3d-modeling-and-ai-reconstruction-main/` or the root ZIP originals.

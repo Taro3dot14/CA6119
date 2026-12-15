@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-12-15T02:34:00.839520+00:00",
+  "reference_trad_mm": [
+    237.04,
+    237.04,
+    200.0
+  ],
+  "normalization": "Uniform scale to height 200 mm; bottoms grounded at Z=0; XY centered per slot",
+  "renderer": "BLENDER_EEVEE_NEXT",
+  "resolution": "1024x1024 (strip 2048x768)",
+  "models": [
+    {
+      "id": "traditional",
+      "label": "Traditional Blender (9-part)",
+      "notes": "Reference CAD; nine named components.",
+      "bbox_mm": [
+        237.0438,
+        237.0438,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 0.0016,
+      "depth_dev_vs_trad_pct": 0.0016,
+      "height_dev_vs_trad_pct": 0.0,
+      "stats": {
+        "mesh_object_count": 9,
+        "object_names": [
+          "Bunny",
+          "Gift_Front",
+          "Gift_Left",
+          "Gift_Right",
+          "Glass_Cover",
+          "Snow_Insert",
+          "Tree_Left",
+          "Tree_Right",
+          "Wood_Base"
+        ],
+        "object_name_count": 9,
+        "vertex_count": 1905314,
+        "edge_count": 5276655,
+        "face_count": 3370985,
+        "triangle_count": 3811340
+      },
+      "independently_editable_objects": 9,
+      "exportable_obj": true
+    },
+    {
+      "id": "meshy6lite_v01",
+      "label": "Meshy 6 Lite v01",
+      "notes": "A classmate baseline; post-processed materials/scale. Single fused mesh.",
+      "bbox_mm": [
+        248.875,
+        248.935,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 4.9928,
+      "depth_dev_vs_trad_pct": 5.0181,
+      "height_dev_vs_trad_pct": -0.0,
+      "stats": {
+        "mesh_object_count": 1,
+        "object_names": [
+          "Meshy6Lite_original_geometry_material_refinement"
+        ],
+        "object_name_count": 1,
+        "vertex_count": 190279,
+        "edge_count": 571359,
+        "face_count": 380906,
+        "triangle_count": 380906
+      },
+      "independently_editable_objects": 1,
+      "exportable_obj": true
+    },
+    {
+      "id": "hunyuan_studio_v36",
+      "label": "Hunyuan3D Studio V3.6",
+      "notes": "Official studio textured high-poly; single mesh object.",
+      "bbox_mm": [
+        252.8125,
+        253.0404,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 6.6539,
+      "depth_dev_vs_trad_pct": 6.7501,
+      "height_dev_vs_trad_pct": 0.0,
+      "stats": {
+        "mesh_object_count": 1,
+        "object_names": [
+          "Mesh_0"
+        ],
+        "object_name_count": 1,
+        "vertex_count": 321220,
+        "edge_count": 802609,
+        "face_count": 488080,
+        "triangle_count": 488080
+      },
+      "independently_editable_objects": 1,
+      "exportable_obj": true
+    },
+    {
+      "id": "gpt_blender_exp06g",
+      "label": "GPT + Blender EXP06G (primary)",
+      "notes": "Friend-account short-prompt primary GPT control; first script sealed.",
+      "bbox_mm": [
+        237.964,
+        237.964,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 0.3898,
+      "depth_dev_vs_trad_pct": 0.3898,
+      "height_dev_vs_trad_pct": -0.0,
+      "stats": {
+        "mesh_object_count": 69,
+        "object_names": [
+          "Blown_glass_|_double_wall",
+          "Body",
+          "Bow_\u2022_centre",
+          "Bow_\u2022_centre.001",
+          "Bow_\u2022_centre.002",
+          "Bow_\u2022_draped_end",
+          "Bow_\u2022_draped_end.001",
+          "Bow_\u2022_draped_end.002",
+          "Bow_\u2022_loop",
+          "Bow_\u2022_loop.001",
+          "Bow_\u2022_loop.002",
+          "Candied_orange",
+          "Chocolate_button",
+          "Cotton_tail",
+          "Crown",
+          "Crown.001",
+          "Fine_gold_garland",
+          "Fine_gold_garland.001",
+          "Garland_\u2022_end",
+          "Garland_\u2022_end.001",
+          "Gold_baubles",
+          "Gold_baubles.001",
+          "Head",
+          "Keepsake_box",
+          "Keepsake_box.001",
+          "Keepsake_box.002",
+          "Left_ear",
+          "Lift-off_lid",
+          "Lift-off_lid.001",
+          "Lift-off_lid.002",
+          "Plinth_|_turned_walnut",
+          "Pom-pom",
+          "Right_ear",
+          "Rippling_snowbank",
+          "Santa_hat_\u2022_fold",
+          "Satin_\u2022_band",
+          "Satin_\u2022_band.001",
+          "Satin_\u2022_band.002",
+          "Scarf_\u2022_collar",
+          "Scarf_\u2022_knot"
+        ],
+        "object_name_count": 69,
+        "vertex_count": 219072,
+        "edge_count": 623044,
+        "face_count": 404392,
+        "triangle_count": 404392
+      },
+      "independently_editable_objects": 69,
+      "exportable_obj": true
+    },
+    {
+      "id": "gpt_blender_exp06f",
+      "label": "GPT + Blender EXP06F (protocol appendix)",
+      "notes": "Isolated long-task appendix; not the primary GPT comparison slot.",
+      "bbox_mm": [
+        241.3421,
+        241.3419,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 1.8149,
+      "depth_dev_vs_trad_pct": 1.8149,
+      "height_dev_vs_trad_pct": -0.0,
+      "stats": {
+        "mesh_object_count": 428,
+        "object_names": [
+          "Evergreen_A_|_continuous_spiral_gold_garland",
+          "Evergreen_A_|_garland_lower_clasp",
+          "Evergreen_A_|_garland_upper_clasp",
+          "Evergreen_A_|_gold_bauble_001",
+          "Evergreen_A_|_gold_bauble_002",
+          "Evergreen_A_|_gold_bauble_003",
+          "Evergreen_A_|_gold_bauble_004",
+          "Evergreen_A_|_gold_bauble_005",
+          "Evergreen_A_|_gold_bauble_006",
+          "Evergreen_A_|_gold_bauble_007",
+          "Evergreen_A_|_gold_bauble_008",
+          "Evergreen_A_|_gold_bauble_009",
+          "Evergreen_A_|_gold_bauble_010",
+          "Evergreen_A_|_gold_bauble_011",
+          "Evergreen_A_|_gold_bauble_012",
+          "Evergreen_A_|_gold_bauble_013",
+          "Evergreen_A_|_gold_bauble_014",
+          "Evergreen_A_|_gold_bauble_015",
+          "Evergreen_A_|_gold_bauble_016",
+          "Evergreen_A_|_gold_bauble_017",
+          "Evergreen_A_|_gold_bauble_018",
+          "Evergreen_A_|_gold_bauble_019",
+          "Evergreen_A_|_gold_bauble_020",
+          "Evergreen_A_|_gold_bauble_021",
+          "Evergreen_A_|_gold_bauble_022",
+          "Evergreen_A_|_gold_bauble_023",
+          "Evergreen_A_|_gold_bauble_024",
+          "Evergreen_A_|_gold_bauble_025",
+          "Evergreen_A_|_gold_bauble_026",
+          "Evergreen_A_|_gold_bauble_027",
+          "Evergreen_A_|_gold_bauble_028",
+          "Evergreen_A_|_gold_bauble_029",
+          "Evergreen_A_|_gold_bauble_030",
+          "Evergreen_A_|_gold_bauble_031",
+          "Evergreen_A_|_gold_bauble_032",
+          "Evergreen_A_|_gold_bauble_033",
+          "Evergreen_A_|_gold_bauble_034",
+          "Evergreen_A_|_gold_bauble_035",
+          "Evergreen_A_|_gold_bauble_036",
+          "Evergreen_A_|_gold_bauble_037"
+        ],
+        "object_name_count": 428,
+        "vertex_count": 759106,
+        "edge_count": 1520370,
+        "face_count": 762116,
+        "triangle_count": 1516508
+      },
+      "independently_editable_objects": 428,
+      "exportable_obj": true
+    },
+    {
+      "id": "hunyuan_hf_shape",
+      "label": "Hunyuan3D-2.1 HF Gen Shape",
+      "notes": "Shape-only shell; interior ornaments not recovered. Comparison case.",
+      "bbox_mm": [
+        243.66,
+        243.418,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 2.7928,
+      "depth_dev_vs_trad_pct": 2.6907,
+      "height_dev_vs_trad_pct": -0.0,
+      "stats": {
+        "mesh_object_count": 1,
+        "object_names": [
+          "EXP01_hunyuan3d21_shape"
+        ],
+        "object_name_count": 1,
+        "vertex_count": 276524,
+        "edge_count": 829578,
+        "face_count": 553052,
+        "triangle_count": 553052
+      },
+      "independently_editable_objects": 1,
+      "exportable_obj": true
+    }
+  ],
+  "blend": "D:\\CA6119\\CA6119_AI_Optimization\\05_evaluation\\comparison\\Step4_Unified_Compare.blend",
+  "screenshots": "D:\\CA6119\\CA6119_AI_Optimization\\05_evaluation\\screenshots\\step4"
+}

@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-15T02:51:29.296189+00:00",
+  "definitions": {
+    "traditional": "D:\\CA6119\\CA6119_AI_Optimization\\01_reference\\traditional_model\\SnowGlobe_Complete.obj",
+    "original_ai": "D:\\CA6119\\CA6119_AI_Optimization\\02_baseline\\Meshy_6_Lite\\SnowGlobe_AI_v0.1.0\\SnowGlobe_AI.obj",
+    "final_ai": "D:\\CA6119\\CA6119_AI_Optimization\\06_final_model\\SnowGlobe_AI_Final.blend",
+    "note": "Original AI = Meshy 6 Lite v01 (A). Final = GPT-G post OPT04 selected in Step 6."
+  },
+  "models": [
+    {
+      "id": "traditional",
+      "label": "Traditional Blender",
+      "role": "reference CAD",
+      "mesh_objects": 9,
+      "vertices": 1905314,
+      "triangles": 3811340,
+      "size_mm": [
+        237.0439,
+        237.0439,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 0.0,
+      "depth_dev_vs_trad_pct": 0.0
+    },
+    {
+      "id": "original_ai_meshy6lite_v01",
+      "label": "Original AI \u00b7 Meshy 6 Lite v01",
+      "role": "A baseline / pure I2-3D",
+      "mesh_objects": 1,
+      "vertices": 190279,
+      "triangles": 380906,
+      "size_mm": [
+        248.875,
+        248.935,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 4.9928,
+      "depth_dev_vs_trad_pct": 5.0181
+    },
+    {
+      "id": "final_ai_gptg",
+      "label": "Final Optimized AI \u00b7 GPT-G OPT04",
+      "role": "selected final",
+      "mesh_objects": 69,
+      "vertices": 219072,
+      "triangles": 404392,
+      "size_mm": [
+        237.9639,
+        237.964,
+        200.0
+      ],
+      "width_dev_vs_trad_pct": 0.3898,
+      "depth_dev_vs_trad_pct": 0.3898
+    }
+  ]
+}

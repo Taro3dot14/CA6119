@@ -73,8 +73,8 @@ A 同学已经采用多视角观察、Solid View、内部视角、局部细节�
 
 ### 我负责
 
-1. 探索其他可能比 Meshy 6 Lite 更好的 AI 三维建模工具。
-2. 对不同 AI 模型进行统一、合理的评估。
+1. 在 A 同学 Meshy / Tripo 工作之外，探索其他 AI 三维建模工具；当前正式对照收敛为 **Hunyuan3D** 与 **GPT + Blender（主对照 EXP06G）**；EXP06F 保留为协议附录。
+2. 对 **Meshy 6 Lite、Hunyuan3D、GPT + Blender（G）** 三种结果进行统一评估与比较（Hi3D 等仅作定性补充；F 作方法附录）。
 3. 优化 AI 模型的生成策略及生成结果。
 4. 完成最终 AI 模型选型。
 5. 比较传统 Blender 建模与 AI 三维建模的优势、局限性及易用性。
@@ -160,15 +160,28 @@ CA6119_AI_Optimization/
 
 ### Step 3：探索其他 AI 三维建模工具
 
-在 A 同学已有实验基础上，优先探索以下候选模型：
+#### 3.1 当前范围（已收敛）
 
-1. Tencent Hunyuan3D
-2. Microsoft TRELLIS.2
-3. Hi3D / Hitem3D
-4. Hyper3D Rodin（备选）
-5. GPT + Blender Python（可选的独立实验路线）
+Step 3 **暂时不再扩展** TRELLIS.2、Rodin、Seed3D 等付费/受阻平台。当前可进入正式对比的新增路线为：
 
-首先调研这些模型当前可用的官方网站、在线 Demo、实际模型版本、免费额度、导出权限、输入方式及硬件要求。
+1. **Tencent Hunyuan3D**（已导出：HF Shape + Official Studio V3.6）
+2. **GPT + Blender Python**（**主对照：EXP06G** 朋友账号 + 短 prompt；**附录：EXP06F** 隔离执行 + 长 `task.txt`）
+
+**Hi3D / Hitem3D** 仅有网页预览截图、免费档无法下载 mesh，**不进入定量 mesh 对比**，可保留截图作定性补充说明。
+
+后续评估与选型的 **主比较对象固定为三种**：
+
+| 角色 | 模型 | 说明 |
+|---|---|---|
+| A 同学基线 | **Meshy 6 Lite v01** | `02_baseline/Meshy_6_Lite/` |
+| Step 3 新增 | **Hunyuan3D** | `03_model_exploration/EXP01_Hunyuan3D/` |
+| Step 3 新增 | **GPT + Blender（主对照 G）** | `EXP06_GPT_Blender/EXP06G_friend_account/`；F 见 `EXP06F_isolated/` 协议附录 |
+
+三者均使用同一张 `input.png`（或等价副本）作为产品图像输入；GPT 路线另有任务文本约束，报告中需与图生 3D 平台区分说明。主对照采用 G 的原因：外账号、一句短 prompt，与 Meshy/Hunyuan 的“单图输入”更可比；F 证明加严隔离与长任务仍可出结果，但不作为主槽位。
+
+#### 3.2 调研与实验记录要求
+
+首先调研候选平台当时可用的官方网站、在线 Demo、实际模型版本、免费额度、导出权限、输入方式及硬件要求。
 
 优先使用能够在线运行和免费导出模型的方案，不要直接部署需要大量 GPU 资源的模型。
 
@@ -194,7 +207,7 @@ CA6119_AI_Optimization/
 | Export Cost | 导出费用 |
 | Main Findings | 主要优缺点 |
 
-保存原始生成模型、生成参数截图、渲染图片及实验记录。
+保存原始生成模型、生成参数截图、渲染图片及实验记录。Hi3D 等无法导出者至少保存预览截图与阻塞原因。
 
 如果某个平台需要登录、人工上传图片、验证码、购买额度或人工确认，请给出准确的网址、操作步骤和需要我提供的文件。
 
@@ -203,6 +216,8 @@ CA6119_AI_Optimization/
 ### Step 4：建立统一的模型评估流程
 
 不采用复杂的主观百分制加权评分。延续 A 同学的定性评估方法，并增加标准化检查规则及客观量化指标。
+
+**定量与标准化视图对比**优先覆盖三套可导出结果：**Meshy 6 Lite v01、Hunyuan3D、GPT + Blender EXP06G**。EXP06F 与 Hi3D 等仅作附录/定性，不占主对比槽位。
 
 #### 4.1 基础条件检查
 
@@ -360,7 +375,7 @@ Relative Deviation = abs(AI Dimension - Reference Dimension) / Reference Dimensi
 
 ### Step 6：最终模型选型
 
-综合 A 同学已有实验和本次新增实验，完成最终选型。不强制使用加权总分。
+综合 A 同学已有实验和本次 Step 3 新增实验，在 **Meshy 6 Lite v01、Hunyuan3D、GPT + Blender EXP06G** 三者中完成最终选型。不强制使用加权总分。EXP06F、Hi3D 预览等不参与最终选型票决，仅可在报告中作方法/定性附录。
 
 优先按照以下顺序进行判断：
 
@@ -372,7 +387,7 @@ Relative Deviation = abs(AI Dimension - Reference Dimension) / Reference Dimensi
 
 生成统一的模型对比表，记录每个候选模型的优点、缺陷、量化指标、优化潜力和最终决定。
 
-不能预先假定其他模型一定比 Meshy 6 Lite 更好。如果实验结果显示 Meshy 6 Lite 仍然是最佳方案，也可以继续选择它。最终选择必须由实际实验结果支持。
+不能预先假定其他模型一定比 Meshy 6 Lite 更好。如果实验结果显示 Meshy 6 Lite 仍然是最佳方案，也可以继续选择它。最终选择必须由实际实验结果支持。报告须注明 GPT 主对照为 EXP06G，EXP06F 为协议附录及二者差异。
 
 ### Step 7：传统建模与 AI 建模的比较
 
@@ -408,6 +423,8 @@ Relative Deviation = abs(AI Dimension - Reference Dimension) / Reference Dimensi
 每项重要结论应尽量对应真实的实验现象、截图或量化数据，避免使用没有实验依据的泛泛描述。
 
 ### Step 8：整理最终成果及交付文件
+
+**状态（2026-12-15）：已完成。** 最终包在 `CA6119_AI_Optimization/06_final_model/`；英文报告 `07_report/AI_Optimization_Report.en.md`；C 交接 `07_report/HANDOFF_classmate_C.md`。OBJ 重导入验证约 **237.96×237.96×200 mm**、**404392** 三角面、**69** 网格。
 
 最终生成：
 

@@ -1,0 +1,17 @@
+{
+  "profile": "LocalMeshTrial.eb86a348d5e44b7299906e9ebedbd9b2",
+  "sid": "S-1-15-2-1262335415-3681891671-2812118427-3184022346-563088190-3574230239-4042621016",
+  "capabilities": [],
+  "args": [
+    "C:\\Users\\xinyi\\AppData\\Local\\Temp\\trial_9b7315d\\runtime\\blender.exe",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-P",
+    "C:\\Users\\xinyi\\AppData\\Local\\Temp\\trial_9b7315d\\execution\\generate.py"
+  ],
+  "pid": 25228,
+  "exit_code": 0
+}

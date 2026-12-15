@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-14T15:02:26.141244+00:00",
+  "method": "Hybrid Modeling \u2014 Blender Python parametric (LLM/agent assisted)",
+  "not_pure_image_to_3d": true,
+  "source_dimensions_mm": {
+    "glass_od": 212.39,
+    "glass_h": 170.54,
+    "glass_wall": 2.13,
+    "glass_opening_id": 198.28,
+    "base_w": 237.04,
+    "base_h": 44.7,
+    "seat_inner": 197.3,
+    "seat_outer": 208.04,
+    "seat_z": 29.46
+  },
+  "bbox_mm": [
+    237.03999817371368,
+    237.03999817371368,
+    203.523650765419
+  ],
+  "mesh_object_count": 2,
+  "object_names": [
+    "Wood_Base",
+    "Glass_Cover"
+  ],
+  "vertex_count": 7362,
+  "edge_count": 14688,
+  "face_count": 7330,
+  "triangle_count": 14716,
+  "outputs": {
+    "blend": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP06_GPT_Blender\\raw_export\\EXP06_parametric_glass_base.blend",
+    "obj": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP06_GPT_Blender\\raw_export\\EXP06_parametric_glass_base.obj",
+    "screenshots": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP06_GPT_Blender\\screenshots"
+  },
+  "next_step": "Optionally boolean/place AI interior mesh (Hunyuan/Meshy) under glass as a separate hybrid assembly experiment"
+}

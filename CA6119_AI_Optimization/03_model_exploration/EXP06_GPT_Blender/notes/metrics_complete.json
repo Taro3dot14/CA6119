@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-14T15:10:11.732176+00:00",
+  "method": "Pure GPT/Agent + Blender Python procedural (NOT image-to-3D)",
+  "not_pure_image_to_3d": true,
+  "parts": [
+    "Glass_Cover",
+    "Wood_Base",
+    "Snow_Insert",
+    "Tree_Left",
+    "Tree_Right",
+    "Bunny",
+    "Gift_Left",
+    "Gift_Right",
+    "Gift_Front"
+  ],
+  "detail_features": [
+    "glass solidify wall",
+    "wood seat groove",
+    "Merry Christmas engraving attempt",
+    "snow dome + 6 recesses",
+    "tree tiers + star + ornaments + spiral garland",
+    "bunny ears/hat/scarf/pom",
+    "gift ribbon + bow loops"
+  ],
+  "bbox_mm": [
+    237.03999817371368,
+    237.03999817371368,
+    175.31000077724457
+  ],
+  "mesh_object_count": 9,
+  "object_names": [
+    "Wood_Base",
+    "Snow_Insert",
+    "Tree_Left",
+    "Tree_Right",
+    "Bunny",
+    "Gift_Left",
+    "Gift_Right",
+    "Gift_Front",
+    "Glass_Cover"
+  ],
+  "vertex_count": 51451,
+  "edge_count": 103785,
+  "face_count": 52547,
+  "triangle_count": 102510,
+  "outputs": {
+    "blend": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP06_GPT_Blender\\raw_export\\EXP06_complete_snowglobe.blend",
+    "obj": "D:\\CA6119\\CA6119_AI_Optimization\\03_model_exploration\\EXP06_GPT_Blender\\raw_export\\EXP06_complete_snowglobe.obj"
+  }
+}

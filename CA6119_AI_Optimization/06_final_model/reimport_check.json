@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-15T02:54:07.252029+00:00",
+  "blend": "D:\\CA6119\\CA6119_AI_Optimization\\06_final_model\\SnowGlobe_AI_Final.blend",
+  "obj": "D:\\CA6119\\CA6119_AI_Optimization\\06_final_model\\SnowGlobe_AI_Final.obj",
+  "glb": "D:\\CA6119\\CA6119_AI_Optimization\\06_final_model\\SnowGlobe_AI_Final.glb",
+  "final_render": "D:\\CA6119\\CA6119_AI_Optimization\\06_final_model\\final_render.png",
+  "textures_dir": "D:\\CA6119\\CA6119_AI_Optimization\\06_final_model\\textures",
+  "source_mesh_objects": 69,
+  "source_triangles": 404392,
+  "source_size_mm": [
+    237.964,
+    237.964,
+    200.0
+  ],
+  "obj_reimport_mesh_objects": 69,
+  "obj_reimport_triangles": 404392,
+  "obj_reimport_size_mm": [
+    237.964,
+    237.964,
+    200.0
+  ],
+  "triangle_delta": 0,
+  "notes": [
+    "OBJ materials/textures are limited vs BLEND/GLB; prefer BLEND for glass review.",
+    "Procedural packed images exported to textures/ when Blender could save them."
+  ]
+}

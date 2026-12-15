@@ -1,0 +1,4 @@
+id,label,role,mesh_objects,vertices,triangles,size_mm,width_dev_vs_trad_pct,depth_dev_vs_trad_pct
+traditional,Traditional Blender,reference CAD,9,1905314,3811340,"[237.0439, 237.0439, 200.0]",0.0,0.0
+original_ai_meshy6lite_v01,Original AI · Meshy 6 Lite v01,A baseline / pure I2-3D,1,190279,380906,"[248.875, 248.935, 200.0]",4.9928,5.0181
+final_ai_gptg,Final Optimized AI · GPT-G OPT04,selected final,69,219072,404392,"[237.9639, 237.964, 200.0]",0.3898,0.3898

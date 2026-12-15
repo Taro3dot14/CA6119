@@ -1,0 +1,59 @@
+{
+  "views": [
+    [
+      "preview",
+      0,
+      15
+    ],
+    [
+      "front",
+      0,
+      0
+    ],
+    [
+      "back",
+      180,
+      0
+    ],
+    [
+      "right",
+      90,
+      0
+    ],
+    [
+      "top",
+      0,
+      90
+    ],
+    [
+      "oblique",
+      35,
+      25
+    ],
+    [
+      "solid",
+      30,
+      20
+    ],
+    [
+      "interior",
+      -20,
+      22
+    ],
+    [
+      "interior_solid",
+      35,
+      22
+    ]
+  ],
+  "hidden_only_in_interior": [
+    "Glass cloche | continuous hollow shell"
+  ],
+  "renderer": "Cycles",
+  "samples": 48,
+  "hardware": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "projection": "orthographic",
+  "span_m": 0.282370388507843,
+  "resolution": 1254,
+  "seconds": 38.157
+}

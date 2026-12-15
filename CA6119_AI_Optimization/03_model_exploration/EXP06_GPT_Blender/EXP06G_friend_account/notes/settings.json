@@ -1,0 +1,19 @@
+{
+  "experiment": "EXP06G",
+  "source_script_filename": "WinterGlobe.py",
+  "model_py_sha256": "e8d04f6f4d31be841e7cfd3836af59c7592aac62c0f9bb1683465032b6eb093d",
+  "input_sha256": "988cb5937a4af1640bb9c0a6a47d272e96b7a8bad624c3a3549a9a5910edd4a0",
+  "prompt": "Generate a 3D model from the attached image using Blender Python.",
+  "prompt_file": "protocol/task.txt",
+  "session": "friend GPT account; first script accepted unmodified",
+  "runtime_image_read": false,
+  "runtime_note": "Script builds procedural textures in temp; does not open input.png at execution time. Visual estimates are encoded in the script.",
+  "blender": "4.5.17 LTS",
+  "global_seed_in_script": 2412,
+  "execution_seconds": 2.0161,
+  "export_seconds": 0.0847,
+  "scaled_size_mm": [237.964, 237.964, 200.0],
+  "width_dev_vs_trad_pct": 0.3898,
+  "mesh_objects": 69,
+  "triangles": 404392
+}

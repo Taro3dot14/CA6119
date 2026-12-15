@@ -1,0 +1,470 @@
+{
+  "utc": "2026-12-14T15:28:17.658887+00:00",
+  "build_sec": 9.176,
+  "export_sec": 0.066,
+  "render_sec": 36.714,
+  "native": {
+    "dimensions_mm": [
+      237.04,
+      237.04,
+      200.0
+    ],
+    "vertices": 160071,
+    "faces": 165746,
+    "triangles": 319098,
+    "parts": {
+      "Glass_Cover": {
+        "min_mm": [
+          -106.195,
+          -106.195,
+          29.46
+        ],
+        "max_mm": [
+          106.195,
+          106.195,
+          200.0
+        ],
+        "dimensions_mm": [
+          212.39,
+          212.39,
+          170.54
+        ],
+        "triangles": 99328,
+        "vertices": 49666,
+        "faces": 49920,
+        "materials": [
+          "Crystal"
+        ],
+        "opening_mm": 198.28,
+        "rim_wall_mm": 2.13
+      },
+      "Wood_Base": {
+        "min_mm": [
+          -118.52,
+          -118.52,
+          0.0
+        ],
+        "max_mm": [
+          118.52,
+          118.52,
+          44.7
+        ],
+        "dimensions_mm": [
+          237.04,
+          237.04,
+          44.7
+        ],
+        "triangles": 45568,
+        "vertices": 22786,
+        "faces": 22602,
+        "materials": [
+          "Carved_walnut",
+          "Walnut"
+        ]
+      },
+      "Snow_Insert": {
+        "min_mm": [
+          -98.62,
+          -98.62,
+          31.5
+        ],
+        "max_mm": [
+          98.62,
+          98.62,
+          70.25
+        ],
+        "dimensions_mm": [
+          197.24,
+          197.24,
+          38.75
+        ],
+        "triangles": 42118,
+        "vertices": 21067,
+        "faces": 21240,
+        "materials": [
+          "Snow"
+        ]
+      },
+      "Bunny": {
+        "min_mm": [
+          -20.5,
+          -30.6,
+          56.0
+        ],
+        "max_mm": [
+          20.5,
+          3.9,
+          121.6094
+        ],
+        "dimensions_mm": [
+          41.0,
+          34.5,
+          65.6094
+        ],
+        "triangles": 24448,
+        "vertices": 12250,
+        "faces": 12636,
+        "materials": [
+          "Apricot",
+          "Cocoa",
+          "Cranberry",
+          "Ivory"
+        ]
+      },
+      "Tree_Left": {
+        "min_mm": [
+          -86.4429,
+          -19.5399,
+          56.0
+        ],
+        "max_mm": [
+          -8.1595,
+          58.4373,
+          165.5
+        ],
+        "dimensions_mm": [
+          78.2834,
+          77.9772,
+          109.5
+        ],
+        "triangles": 50872,
+        "vertices": 25682,
+        "faces": 28246,
+        "materials": [
+          "Bark",
+          "Fir",
+          "Gilt"
+        ]
+      },
+      "Tree_Right": {
+        "min_mm": [
+          14.2847,
+          -13.3735,
+          56.0
+        ],
+        "max_mm": [
+          79.5329,
+          52.1274,
+          148.62
+        ],
+        "dimensions_mm": [
+          65.2482,
+          65.5009,
+          92.62
+        ],
+        "triangles": 47296,
+        "vertices": 23850,
+        "faces": 26152,
+        "materials": [
+          "Bark",
+          "Fir",
+          "Gilt"
+        ]
+      },
+      "Gift_Left": {
+        "min_mm": [
+          -60.3259,
+          -58.9904,
+          56.0
+        ],
+        "max_mm": [
+          -29.6741,
+          -26.6741,
+          83.9576
+        ],
+        "dimensions_mm": [
+          30.6518,
+          32.3164,
+          27.9576
+        ],
+        "triangles": 3156,
+        "vertices": 1590,
+        "faces": 1650,
+        "materials": [
+          "Champagne_satin",
+          "Ruby_check"
+        ]
+      },
+      "Gift_Right": {
+        "min_mm": [
+          30.958,
+          -55.8121,
+          56.0
+        ],
+        "max_mm": [
+          57.042,
+          -27.958,
+          80.3119
+        ],
+        "dimensions_mm": [
+          26.0839,
+          27.8541,
+          24.3119
+        ],
+        "triangles": 3156,
+        "vertices": 1590,
+        "faces": 1650,
+        "materials": [
+          "Cranberry",
+          "Pine_dots"
+        ]
+      },
+      "Gift_Front": {
+        "min_mm": [
+          15.0618,
+          -79.0424,
+          56.0
+        ],
+        "max_mm": [
+          36.9382,
+          -55.0618,
+          77.7314
+        ],
+        "dimensions_mm": [
+          21.8764,
+          23.9806,
+          21.7314
+        ],
+        "triangles": 3156,
+        "vertices": 1590,
+        "faces": 1650,
+        "materials": [
+          "Candy_stripe",
+          "Champagne_satin"
+        ]
+      }
+    }
+  },
+  "obj_reimport": {
+    "dimensions_mm": [
+      237.04,
+      237.04,
+      200.0
+    ],
+    "vertices": 160071,
+    "faces": 165746,
+    "triangles": 319098,
+    "parts": {
+      "Bunny": {
+        "min_mm": [
+          -20.5,
+          -30.6,
+          56.0
+        ],
+        "max_mm": [
+          20.5,
+          3.9,
+          121.609
+        ],
+        "dimensions_mm": [
+          41.0,
+          34.5,
+          65.609
+        ],
+        "triangles": 24448,
+        "vertices": 12250,
+        "faces": 12636,
+        "materials": [
+          "Apricot",
+          "Cocoa",
+          "Cranberry",
+          "Ivory"
+        ]
+      },
+      "Gift_Front": {
+        "min_mm": [
+          15.062,
+          -79.042,
+          56.0
+        ],
+        "max_mm": [
+          36.938,
+          -55.062,
+          77.731
+        ],
+        "dimensions_mm": [
+          21.876,
+          23.98,
+          21.731
+        ],
+        "triangles": 3156,
+        "vertices": 1590,
+        "faces": 1650,
+        "materials": [
+          "Candy_stripe",
+          "Champagne_satin"
+        ]
+      },
+      "Gift_Left": {
+        "min_mm": [
+          -60.326,
+          -58.99,
+          56.0
+        ],
+        "max_mm": [
+          -29.674,
+          -26.674,
+          83.958
+        ],
+        "dimensions_mm": [
+          30.652,
+          32.316,
+          27.958
+        ],
+        "triangles": 3156,
+        "vertices": 1590,
+        "faces": 1650,
+        "materials": [
+          "Champagne_satin",
+          "Ruby_check"
+        ]
+      },
+      "Gift_Right": {
+        "min_mm": [
+          30.958,
+          -55.812,
+          56.0
+        ],
+        "max_mm": [
+          57.042,
+          -27.958,
+          80.312
+        ],
+        "dimensions_mm": [
+          26.084,
+          27.854,
+          24.312
+        ],
+        "triangles": 3156,
+        "vertices": 1590,
+        "faces": 1650,
+        "materials": [
+          "Cranberry",
+          "Pine_dots"
+        ]
+      },
+      "Glass_Cover": {
+        "min_mm": [
+          -106.195,
+          -106.195,
+          29.46
+        ],
+        "max_mm": [
+          106.195,
+          106.195,
+          200.0
+        ],
+        "dimensions_mm": [
+          212.39,
+          212.39,
+          170.54
+        ],
+        "triangles": 99328,
+        "vertices": 49666,
+        "faces": 49920,
+        "materials": [
+          "Crystal"
+        ],
+        "opening_mm": 198.279,
+        "rim_wall_mm": 2.131
+      },
+      "Snow_Insert": {
+        "min_mm": [
+          -98.62,
+          -98.62,
+          31.5
+        ],
+        "max_mm": [
+          98.62,
+          98.62,
+          70.25
+        ],
+        "dimensions_mm": [
+          197.24,
+          197.24,
+          38.75
+        ],
+        "triangles": 42118,
+        "vertices": 21067,
+        "faces": 21240,
+        "materials": [
+          "Snow"
+        ]
+      },
+      "Tree_Left": {
+        "min_mm": [
+          -86.443,
+          -19.54,
+          56.0
+        ],
+        "max_mm": [
+          -8.159,
+          58.437,
+          165.5
+        ],
+        "dimensions_mm": [
+          78.284,
+          77.977,
+          109.5
+        ],
+        "triangles": 50872,
+        "vertices": 25682,
+        "faces": 28246,
+        "materials": [
+          "Bark",
+          "Fir",
+          "Gilt"
+        ]
+      },
+      "Tree_Right": {
+        "min_mm": [
+          14.285,
+          -13.374,
+          56.0
+        ],
+        "max_mm": [
+          79.533,
+          52.127,
+          148.62
+        ],
+        "dimensions_mm": [
+          65.248,
+          65.501,
+          92.62
+        ],
+        "triangles": 47296,
+        "vertices": 23850,
+        "faces": 26152,
+        "materials": [
+          "Bark",
+          "Fir",
+          "Gilt"
+        ]
+      },
+      "Wood_Base": {
+        "min_mm": [
+          -118.52,
+          -118.52,
+          -0.0
+        ],
+        "max_mm": [
+          118.52,
+          118.52,
+          44.7
+        ],
+        "dimensions_mm": [
+          237.04,
+          237.04,
+          44.7
+        ],
+        "triangles": 45568,
+        "vertices": 22786,
+        "faces": 22602,
+        "materials": [
+          "Carved_walnut",
+          "Walnut"
+        ]
+      }
+    }
+  }
+}

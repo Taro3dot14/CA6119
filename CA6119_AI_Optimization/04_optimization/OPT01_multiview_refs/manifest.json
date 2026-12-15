@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-15T02:40:58.642892+00:00",
+  "source": "D:\\CA6119\\CA6119_AI_Optimization\\01_reference\\traditional_model\\SnowGlobe_Complete.obj",
+  "multiview": [
+    "trad_front.png",
+    "trad_back.png",
+    "trad_left.png",
+    "trad_right.png",
+    "trad_top.png",
+    "trad_oblique.png"
+  ],
+  "component": [
+    "interior_assembly_front.png",
+    "interior_assembly_oblique.png",
+    "glass_only_front.png",
+    "glass_only_oblique.png",
+    "glass_opaque_grey_front.png"
+  ]
+}

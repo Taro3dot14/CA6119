@@ -15,7 +15,7 @@ Shared input (do not replace unless running a controlled ablation):
 | 2 | **Microsoft TRELLIS.2** | Official HF Space; free GLB export; PBR / transparency claims useful for glass |
 | 3 | **Hyper3D Rodin** | Free preview for some tiers; OBJ/GLB export; pay-by-confirm (ask before spending) |
 | 4 | **Hi3D (ex-Hitem3D)** | Useful for visual preview only on free plan — **downloads locked** without paid plan |
-| 5 | GPT + Blender Python | Optional hybrid later; not a pure image-to-3D baseline |
+| 5 | GPT + Blender Python | **Primary:** [EXP06G](EXP06_GPT_Blender/EXP06G_friend_account/notes/run.md) (friend account, short prompt). **Appendix:** [EXP06F](EXP06_GPT_Blender/EXP06F_isolated/notes/run.md) (isolated long task). Earlier: E blind, D image-only, C hybrid. |
 
 A classmate already screened Meshy / Tripo. Do **not** repeat those as new exploration unless needed for unified scoring later.
 
@@ -81,6 +81,14 @@ Suggested first settings (record exact UI values):
 | Rule | Hover cost before Confirm. **Stop and ask** if any credit charge is shown |
 
 **Experiment folder:** `EXP04_Hyper3D_Rodin/`
+
+### 5) GPT-6.3 Astra + Blender Python
+
+[EXP06F](EXP06_GPT_Blender/EXP06F_isolated/notes/run.md) records a fresh single-image CLI turn and an independent Windows AppContainer check for the Blender execution stage.
+
+This independent hybrid experiment used the existing [Codex session](https://openai.com/codex/) for script authoring and a local [Blender installation](https://www.blender.org/download/) for geometry, rendering and export. The tested environment was Blender 4.5.17 LTS on Windows with bundled Python, NumPy and Segoe Script Bold. Cycles used an RTX 5060 Laptop GPU. The script includes a CPU fallback. No online 3D service or model weights were needed to rerun the script. Local OBJ, MTL and BLEND export succeeded without purchasing credits. Account quota was unmeasured.
+
+The [run log](EXP06_GPT_Blender/notes/run.md) documents the supplied dimensions and the additional information available to this method. Use the following single-image protocol for the online candidates.
 
 ## Round-1 experimental protocol
 

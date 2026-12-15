@@ -1,0 +1,11 @@
+Reconstruct the complete 3D object shown in the attached image using Blender Python.
+
+Preserve its visible geometry, proportions, colors, materials and spatial arrangement as accurately as possible.
+
+Infer hidden geometry solely from the supplied image.
+
+Use arbitrary units. Generate a complete editable 3D model.
+
+Do not use any external references or additional data.
+
+Return only a complete standalone Python script as plain text. Do not call tools or inspect files. It will run once in a factory-empty Blender 4.5.17 background scene. Use Z up, front toward negative Y. Output the subject as editable meshes with materials, ready to export. Omit any stage, lights or cameras. Do not save, export, test or render. Use only bundled modules. The attached PNG is the sole optional file accessible in the script as the absolute path string INPUT_PNG. Seed any randomness.

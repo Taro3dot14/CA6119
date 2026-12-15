@@ -1,0 +1,17 @@
+criterion,traditional,meshy6lite_v01,hunyuan_studio_v36,gpt_blender_exp06g,gpt_blender_exp06f_appendix,hunyuan_hf_shape,hi3d_preview_only
+Glass Cover Completeness,Pass,Pass,Partial,Pass,Pass,Partial,Unknown
+Glass Transparency,Pass,Partial,Partial,Pass,Pass,Fail,Unknown
+Wooden Base,Pass,Pass,Pass,Pass,Pass,Partial,Partial
+Snow Insert,Pass,Pass,Pass,Pass,Pass,Fail,Partial
+Left Christmas Tree,Pass,Pass,Pass,Pass,Pass,Fail,Partial
+Right Christmas Tree,Pass,Pass,Pass,Pass,Pass,Fail,Partial
+Bunny,Pass,Pass,Pass,Pass,Pass,Fail,Partial
+Left Gift,Pass,Pass,Pass,Pass,Pass,Fail,Partial
+Right Gift,Pass,Pass,Pass,Pass,Pass,Fail,Partial
+Front Gift,Pass,Pass,Pass,Pass,Pass,Fail,Partial
+Tree Decorations,Pass,Partial,Partial,Pass,Pass,Fail,Unknown
+Bunny Details,Pass,Partial,Partial,Pass,Pass,Fail,Unknown
+Gift Bow Details,Pass,Partial,Partial,Partial,Partial,Fail,Unknown
+Merry Christmas Lettering,Pass,Partial,Pass,Pass,Pass,Fail,Partial
+True 3D Geometry,Pass,Pass,Pass,Pass,Pass,Fail,Unknown
+Spatial Layout,Pass,Pass,Pass,Pass,Pass,Fail,Partial

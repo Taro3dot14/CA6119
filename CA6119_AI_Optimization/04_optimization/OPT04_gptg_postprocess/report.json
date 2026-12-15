@@ -1,0 +1,24 @@
+{
+  "target": "gpt_blender_exp06g",
+  "operations": [
+    "Group meshes into major collections (Glass, Base, Snow, Trees L/R, Bunny, Gifts)",
+    "Tune glass Principled transmission/IOR",
+    "Export organized BLEND/OBJ without altering source sealed files"
+  ],
+  "collection_object_counts": {
+    "Glass_Cover": 1,
+    "Wood_Base": 1,
+    "Snow_Insert": 4,
+    "Tree_Left": 15,
+    "Tree_Right": 15,
+    "Bunny": 15,
+    "Gift_Group": 18,
+    "Other_Details": 0
+  },
+  "mesh_objects": 69,
+  "outputs": {
+    "blend": "D:\\CA6119\\CA6119_AI_Optimization\\04_optimization\\OPT04_gptg_postprocess\\EXP06G_post.blend",
+    "obj": "D:\\CA6119\\CA6119_AI_Optimization\\04_optimization\\OPT04_gptg_postprocess\\EXP06G_post.obj"
+  },
+  "label": "Post-processed GPT+Blender EXP06G (still Hybrid/procedural origin)"
+}

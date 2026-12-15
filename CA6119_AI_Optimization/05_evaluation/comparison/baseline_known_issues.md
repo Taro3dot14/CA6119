@@ -1,6 +1,6 @@
 # Baseline Known Issues and Notes
 
-Generated: 2026-12-14T07:15:18.438454+00:00
+Generated: 2026-12-14T12:57:56.522184+00:00
 
 ## Source limitation
 
@@ -43,20 +43,8 @@ Traditional object names: Bunny, Gift_Front, Gift_Left, Gift_Right, Glass_Cover,
 - Lettering is textured rather than engraved geometry
 - Manufacturability (wall thickness / fit) not assessed here (classmate C)
 
-## Rendering note (Eevee)
-
-OBJ-imported traditional `Glass_Shell` does **not** reliably reveal interior ornaments under Eevee Next, even after setting Transmission Weight = 1.0 / IOR = 1.45. Side-by-side `compare_*.png` and `traditional_*` shots with glass on may therefore under-represent traditional interior detail.
-
-Use these evidence shots for traditional interior completeness:
-
-- `screenshots/baseline/traditional_front_no_glass.png`
-- `screenshots/baseline/traditional_oblique_no_glass.png`
-
-AI Meshy 6 Lite v01 glass/alpha shading shows interior content in the standard AI views. Mesh counts and measured dimensions above remain the primary quantitative baseline checks.
-
 ## Outputs
 
 - Blender scene: `D:\CA6119\CA6119_AI_Optimization\02_baseline\SnowGlobe_Baseline_Compare.blend`
 - Metrics JSON/CSV: `D:\CA6119\CA6119_AI_Optimization\05_evaluation\metrics`
 - Screenshots: `D:\CA6119\CA6119_AI_Optimization\05_evaluation\screenshots\baseline`
-- Scripts: `scripts/build_baseline.py`, `scripts/rerender_baseline_views.py`, `scripts/fix_traditional_glass_and_rerender.py`

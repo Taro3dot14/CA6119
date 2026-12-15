@@ -1,0 +1,109 @@
+{
+  "experiment": "EXP06D",
+  "author": "GPT-6.3 Astra",
+  "blender": "4.5.17 LTS",
+  "input": "input/input.png",
+  "input_sha256": "988cb5937a4af1640bb9c0a6a47d272e96b7a8bad624c3a3549a9a5910edd4a0",
+  "script_sha256": "737095cbb2a6c697bc8f05301a45f5a26edad3b9a9cf1c154d01f6d2bac54042",
+  "method": "Single image + fitted landmarks + procedural geometry",
+  "units": "one unit per image width",
+  "camera": "orthographic",
+  "bead_seeds": [
+    73,
+    74
+  ],
+  "samples": 32,
+  "render_device": "GPU",
+  "landmarks": {
+    "image_side": 1254,
+    "base_x": [
+      66,
+      1187
+    ],
+    "bottom": 1215,
+    "wood_front": 1004,
+    "snow_front": 909,
+    "dome_top": 145,
+    "circle_xy": [
+      626.2442115265009,
+      643.3126602267619
+    ],
+    "radius": 498.10661678075326,
+    "rim_radius": 489.5,
+    "tilt_deg": 15.960740907088256,
+    "star_boxes": [
+      [
+        374,
+        283,
+        429,
+        335
+      ],
+      [
+        832,
+        349,
+        877,
+        390
+      ]
+    ],
+    "eye_boxes": [
+      [
+        581,
+        638,
+        598,
+        655
+      ],
+      [
+        648,
+        640,
+        665,
+        657
+      ]
+    ],
+    "nose": [
+      615,
+      650,
+      633,
+      668
+    ],
+    "ears": [
+      [
+        554,
+        489,
+        598,
+        526
+      ],
+      [
+        653,
+        490,
+        696,
+        526
+      ]
+    ],
+    "hat": [
+      555,
+      530,
+      663,
+      586
+    ],
+    "gifts": [
+      [
+        312,
+        753,
+        456,
+        857
+      ],
+      [
+        795,
+        761,
+        918,
+        852
+      ],
+      [
+        721,
+        813,
+        827,
+        885
+      ]
+    ]
+  }
+}

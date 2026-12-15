@@ -1,0 +1,60 @@
+{
+  "experiment": "EXP06C",
+  "authoring": "GPT-6.3 Astra + Blender Python",
+  "blender": "4.5.17 LTS",
+  "input": "input/input.png",
+  "input_sha256": "988cb5937a4af1640bb9c0a6a47d272e96b7a8bad624c3a3549a9a5910edd4a0",
+  "script_sha256": "051fb361df95ba976d1cba5eeb2c32fee8cc26139273481c1bacdc765b4bf71d",
+  "method": "Visual reference + report dimensions, procedural hybrid",
+  "seed": 6119,
+  "opening_mm": 198.28,
+  "rim_height_mm": 29.46,
+  "nominal_wall_mm": 2.13,
+  "base_radius_mm": 118.52,
+  "trees": [
+    [
+      -47,
+      19,
+      1,
+      96
+    ],
+    [
+      47,
+      19,
+      0.84,
+      75
+    ]
+  ],
+  "gifts": [
+    [
+      -45,
+      -42,
+      23,
+      -22
+    ],
+    [
+      44,
+      -41,
+      19.5,
+      23
+    ],
+    [
+      26,
+      -66,
+      17,
+      -18
+    ]
+  ],
+  "bunny_xy": [
+    0,
+    -13
+  ],
+  "font": "segoescb.ttf",
+  "renderer": "CYCLES",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "resolution": 1280,
+  "samples": 40,
+  "obj_units": "m",
+  "forward": "-Z",
+  "up": "Y"
+}
